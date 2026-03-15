@@ -112,10 +112,10 @@ class _LoginScreenState extends State<LoginScreen> {
                         color: Colors.white.withOpacity(0.2),
                         borderRadius: BorderRadius.circular(16),
                       ),
-                      child: const Icon(
-                        Icons.maps_home_work_rounded,
-                        color: Colors.white,
-                        size: 40,
+                      child: Image.asset(
+                        'assets/logo.png',
+                        height: 48,
+                        width: 48,
                       ),
                     ),
                     const SizedBox(height: 24),

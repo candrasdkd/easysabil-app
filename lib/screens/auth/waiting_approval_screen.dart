@@ -21,10 +21,10 @@ class WaitingApprovalScreen extends StatelessWidget {
                   color: Colors.orange.shade50,
                   shape: BoxShape.circle,
                 ),
-                child: const Icon(
-                  Icons.hourglass_empty_rounded,
-                  size: 100,
-                  color: Colors.orange,
+                child: Image.asset(
+                  'assets/logo.png',
+                  height: 120,
+                  width: 120,
                 ),
               ),
               const SizedBox(height: 48),
