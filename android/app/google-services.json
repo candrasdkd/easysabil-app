@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085601436879",
+    "project_id": "easysabil",
+    "storage_bucket": "easysabil.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085601436879:android:22246ad06ef5cf0dd453ba",
+        "android_client_info": {
+          "package_name": "com.easysabil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3Z6mcssbVCIDftnwqQmhHooSIUDM5_7U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
